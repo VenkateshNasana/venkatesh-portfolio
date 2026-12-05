@@ -1,0 +1,129 @@
+/* ==========================================================================
+   Responsive Breakpoints & Reduced Motion Support
+   ========================================================================== */
+
+@media (max-width: 1100px) {
+  .navbar-nav {
+    display: none;
+  }
+
+  .navbar-toggle {
+    display: inline-flex;
+  }
+
+  .hero-geometry {
+    width: 420px;
+    height: 420px;
+    right: -110px;
+    opacity: 0.55;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .github-repos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --section-pad-y: 76px;
+  }
+
+  .about-grid,
+  .projects-grid,
+  .certifications-grid,
+  .resume-card,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --section-pad-y: 64px;
+    --nav-height: 70px;
+  }
+
+  .container {
+    padding: 0 18px;
+  }
+
+  .hero-section {
+    padding-top: calc(var(--nav-height) + 34px);
+    padding-bottom: 60px;
+  }
+
+  .hero-geometry {
+    width: 320px;
+    height: 320px;
+    right: -120px;
+    top: 28%;
+    opacity: 0.4;
+  }
+
+  .hero-title-divider {
+    display: none;
+  }
+
+  .hero-cta-group {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+    padding: 11px 12px;
+    font-size: 0.85rem;
+  }
+
+  .skills-grid,
+  .github-repos-grid,
+  .experience-readiness-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mobile-nav-list {
+    grid-template-columns: 1fr;
+  }
+
+  .about-main-card,
+  .about-side-card,
+  .project-card,
+  .timeline-card,
+  .experience-card,
+  .resume-card,
+  .contact-info-card,
+  .contact-composer-card {
+    padding: 22px;
+  }
+
+  .timeline-wrapper {
+    padding-left: 26px;
+  }
+
+  .timeline-node {
+    left: -26px;
+  }
+
+  .back-to-top {
+    right: 16px;
+    bottom: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
